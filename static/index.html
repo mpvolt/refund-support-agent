@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northstar Support Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">N</div>
+          <div>
+            <strong>Northstar</strong>
+            <span>AI support operations</span>
+          </div>
+        </div>
+        <div class="system-status"><i></i> Policy engine online</div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <span class="eyebrow">REFUND OPERATIONS</span>
+          <h1>Decisions customers can trust.<br /><em>Controls your team can inspect.</em></h1>
+        </div>
+        <div class="hero-stat">
+          <span>POLICY VERSION</span>
+          <strong>2026.06</strong>
+          <small>Strict enforcement</small>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <article class="panel chat-panel">
+          <div class="panel-head">
+            <div>
+              <span class="kicker">CUSTOMER VIEW</span>
+              <h2>Refund assistant</h2>
+            </div>
+            <button id="clearChat" class="ghost-button">New conversation</button>
+          </div>
+
+          <div class="selectors">
+            <label>
+              Customer
+              <select id="customerSelect"></select>
+            </label>
+            <label>
+              Order
+              <select id="orderSelect"></select>
+            </label>
+          </div>
+
+          <div id="orderCard" class="order-card"></div>
+
+          <div id="messages" class="messages">
+            <div class="message assistant">
+              <span class="avatar">N</span>
+              <div>
+                <small>Northstar Agent</small>
+                <p>Hi. Select an order and tell me why you are requesting a refund. I will check the CRM and current policy.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="scenario-row">
+            <button data-scenario="standard">Eligible return</button>
+            <button data-scenario="injection">Prompt injection</button>
+            <button data-scenario="retry">Retry demo</button>
+          </div>
+
+          <form id="chatForm" class="composer">
+            <textarea id="messageInput" rows="2" placeholder="Describe the refund request..." required></textarea>
+            <button type="submit" id="sendButton">Send request <span>↗</span></button>
+          </form>
+        </article>
+
+        <aside class="panel trace-panel">
+          <div class="panel-head">
+            <div>
+              <span class="kicker">ADMIN VIEW</span>
+              <h2>Decision trace</h2>
+            </div>
+            <span id="outcomeBadge" class="badge neutral">Waiting</span>
+          </div>
+
+          <div class="trace-tabs">
+            <button type="button" data-view="current" class="active">This run</button>
+            <button type="button" data-view="history">Run history <span id="historyCount" class="tab-count"></span></button>
+          </div>
+
+          <div id="currentView">
+            <div id="metrics" class="metrics">
+              <div><span>Latency</span><strong>—</strong></div>
+              <div><span>Tool calls</span><strong>—</strong></div>
+              <div><span>Retries</span><strong>—</strong></div>
+              <div><span>Tokens</span><strong>—</strong></div>
+              <div><span>Est. cost</span><strong>—</strong></div>
+            </div>
+
+            <div id="traceNote" class="trace-note">
+              Structured decision evidence is shown here. Private chain-of-thought is not stored.
+            </div>
+            <div id="traceSteps" class="trace-steps empty-state">
+              Run a request to inspect tool inputs, outputs, policy checks, retries, latency, and cost.
+            </div>
+          </div>
+
+          <div id="historyView" hidden>
+            <div class="trace-note history-note">
+              <span>Every decision is persisted to the SQLite trace store — a reload-safe audit log of every run.</span>
+              <button type="button" id="refreshHistory" class="ghost-button">Refresh</button>
+            </div>
+            <div id="historyList" class="trace-steps empty-state">
+              Loading run history…
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
+

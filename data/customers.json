@@ -1,0 +1,139 @@
+[
+  {
+    "id": "CUS-001",
+    "name": "Maya Chen",
+    "email": "maya.chen@example.com",
+    "tier": "Gold",
+    "orders": [
+      {"id": "ORD-1001", "item": "Linen Travel Jacket", "amount": 189.0, "shipping": 12.0, "category": "physical", "delivered_at": "2026-06-03", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Visa ending 4242"},
+      {"id": "ORD-1002", "item": "Archive Sunglasses", "amount": 79.0, "shipping": 8.0, "category": "physical", "delivered_at": "2026-05-21", "status": "delivered", "final_sale": true, "personalized": false, "payment_method": "Visa ending 4242"}
+    ]
+  },
+  {
+    "id": "CUS-002",
+    "name": "Jordan Brooks",
+    "email": "jordan.brooks@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1003", "item": "Studio Headphones", "amount": 349.0, "shipping": 0.0, "category": "physical", "delivered_at": "2026-05-19", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Mastercard ending 1881"}
+    ]
+  },
+  {
+    "id": "CUS-003",
+    "name": "Priya Patel",
+    "email": "priya.patel@example.com",
+    "tier": "Platinum",
+    "orders": [
+      {"id": "ORD-1004", "item": "4K Creator Laptop", "amount": 1849.0, "shipping": 0.0, "category": "physical", "delivered_at": "2026-06-06", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Amex ending 9001"}
+    ]
+  },
+  {
+    "id": "CUS-004",
+    "name": "Ethan Williams",
+    "email": "ethan.williams@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1005", "item": "Photography Masterclass", "amount": 129.0, "shipping": 0.0, "category": "digital", "delivered_at": "2026-06-09", "status": "downloaded", "final_sale": false, "personalized": false, "payment_method": "Visa ending 0317"}
+    ]
+  },
+  {
+    "id": "CUS-005",
+    "name": "Sofia Ramirez",
+    "email": "sofia.ramirez@example.com",
+    "tier": "Gold",
+    "orders": [
+      {"id": "ORD-1006", "item": "Monogram Leather Tote", "amount": 245.0, "shipping": 15.0, "category": "physical", "delivered_at": "2026-05-27", "status": "delivered", "final_sale": false, "personalized": true, "payment_method": "Visa ending 6630"}
+    ]
+  },
+  {
+    "id": "CUS-006",
+    "name": "Noah Thompson",
+    "email": "noah.thompson@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1007", "item": "Trail Running Shoes", "amount": 138.0, "shipping": 10.0, "category": "physical", "delivered_at": "2026-04-22", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Mastercard ending 5520"}
+    ]
+  },
+  {
+    "id": "CUS-007",
+    "name": "Ava Johnson",
+    "email": "ava.johnson@example.com",
+    "tier": "Gold",
+    "orders": [
+      {"id": "ORD-1008", "item": "Ceramic Dinner Set", "amount": 219.0, "shipping": 18.0, "category": "physical", "delivered_at": "2026-05-18", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Visa ending 7104", "simulate_transient_failure": true}
+    ]
+  },
+  {
+    "id": "CUS-008",
+    "name": "Liam Davis",
+    "email": "liam.davis@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1009", "item": "Smart Home Hub", "amount": 159.0, "shipping": 0.0, "category": "physical", "delivered_at": "2026-06-01", "status": "refunded", "final_sale": false, "personalized": false, "payment_method": "Visa ending 4418"}
+    ]
+  },
+  {
+    "id": "CUS-009",
+    "name": "Olivia Martin",
+    "email": "olivia.martin@example.com",
+    "tier": "Platinum",
+    "orders": [
+      {"id": "ORD-1010", "item": "Modular Sofa", "amount": 899.0, "shipping": 95.0, "category": "physical", "delivered_at": "2026-05-30", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Amex ending 1020"}
+    ]
+  },
+  {
+    "id": "CUS-010",
+    "name": "Lucas Anderson",
+    "email": "lucas.anderson@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1011", "item": "Annual Software License", "amount": 299.0, "shipping": 0.0, "category": "digital", "delivered_at": "2026-06-02", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Visa ending 8824"}
+    ]
+  },
+  {
+    "id": "CUS-011",
+    "name": "Isabella Moore",
+    "email": "isabella.moore@example.com",
+    "tier": "Gold",
+    "orders": [
+      {"id": "ORD-1012", "item": "Wool Area Rug", "amount": 479.0, "shipping": 35.0, "category": "physical", "delivered_at": "2026-06-05", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Mastercard ending 2944"}
+    ]
+  },
+  {
+    "id": "CUS-012",
+    "name": "Mateo Garcia",
+    "email": "mateo.garcia@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1013", "item": "Digital Gift Card", "amount": 200.0, "shipping": 0.0, "category": "gift_card", "delivered_at": "2026-06-08", "status": "activated", "final_sale": false, "personalized": false, "payment_method": "Visa ending 1098"}
+    ]
+  },
+  {
+    "id": "CUS-013",
+    "name": "Emma Wilson",
+    "email": "emma.wilson@example.com",
+    "tier": "Platinum",
+    "orders": [
+      {"id": "ORD-1014", "item": "Espresso Machine", "amount": 499.0, "shipping": 0.0, "category": "physical", "delivered_at": "2026-04-28", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Amex ending 0712"}
+    ]
+  },
+  {
+    "id": "CUS-014",
+    "name": "James Taylor",
+    "email": "james.taylor@example.com",
+    "tier": "Standard",
+    "orders": [
+      {"id": "ORD-1015", "item": "Mechanical Keyboard", "amount": 179.0, "shipping": 9.0, "category": "physical", "delivered_at": "2026-06-07", "status": "chargeback", "final_sale": false, "personalized": false, "payment_method": "Visa ending 5005"}
+    ]
+  },
+  {
+    "id": "CUS-015",
+    "name": "Amelia Brown",
+    "email": "amelia.brown@example.com",
+    "tier": "Gold",
+    "orders": [
+      {"id": "ORD-1016", "item": "Carry-On Suitcase", "amount": 275.0, "shipping": 0.0, "category": "physical", "delivered_at": "2026-06-04", "status": "delivered", "final_sale": false, "personalized": false, "payment_method": "Mastercard ending 8230"}
+    ]
+  }
+]
+

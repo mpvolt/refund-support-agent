@@ -1,0 +1,4 @@
+anthropic==0.78.0
+langgraph==1.0.9
+openai==2.16.0
+pytest==8.4.2
